@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298); /* fondo más intenso */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contenedor {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    width: 420px;
+}
+
+h1 {
+    color: #8e44ad; /* púrpura elegante */
+    margin-bottom: 25px;
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+}
+
+#numero {
+    font-size: 100px;
+    font-weight: bold;
+    color: #c0392b; /* rojo intenso */
+    margin-bottom: 35px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+button {
+    width: 100%;
+    padding: 20px;
+    margin: 12px 0;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 25px; /* más redondos */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    color: #fff;
+}
+
+/* Botón verde fuerte */
+button:nth-of-type(1) {
+    background: linear-gradient(135deg, #00c853, #2e7d32);
+    box-shadow: 0 4px 14px rgba(0, 200, 83, 0.5);
+}
+
+/* Botón naranja fuerte */
+button:nth-of-type(2) {
+    background: linear-gradient(135deg, #ff5722, #e64a19);
+    box-shadow: 0 4px 14px rgba(255, 87, 34, 0.5);
+}
+
+/* Botón azul fuerte */
+button:nth-of-type(3) {
+    background: linear-gradient(135deg, #2962ff, #0039cb);
+    box-shadow: 0 4px 14px rgba(41, 98, 255, 0.5);
+}
+
+button:hover {
+    filter: brightness(1.2);
+    transform: translateY(-4px) scale(1.07);
+}
+
+button:active {
+    transform: translateY(0) scale(0.95);
+}
+
+ 
